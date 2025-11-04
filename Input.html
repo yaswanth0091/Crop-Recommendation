@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Input Module</title>
+        <style>
+            /* Remove default margin and padding from body and html */
+            body, html {
+                margin: -10px;
+                padding: 0;
+                height: 100%;
+                font-family: Arial, sans-serif;
+            }
+            
+            #nav {
+                display: flex;
+                padding-top: 10px;
+            }
+            
+            #d1 {
+                background-color: darkorange;
+                height: 50px;
+                width: 100%;
+            }
+            
+            #d2 {
+                background-image: url("inpimg.jpg");
+                height: 100%;
+                width: 100%;
+                min-height: calc(100vh - 100px);
+                padding-top: 50px; /* Added space between nav and form */
+                box-sizing: border-box;
+            }
+            
+            #d3 {
+                height: 50px;
+                width: 100%;
+                background-color: darkorange;
+            }
+            
+            #fot {
+                display: flex;
+                padding: 20px;
+                margin-top: -10px;
+            }
+            
+            #inpdet {
+                width: 500px;
+                height: auto;
+                border-radius: 10px;
+                border: 1px solid black;
+                padding: 30px;
+                margin-left: auto;
+                margin-right: auto;
+                background-color: rgba(255, 255, 255, 0.6);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+            
+            .form-row {
+                display: flex;
+                align-items: center;
+                margin-bottom: 15px;
+            }
+            
+            .label-col {
+                width: 150px;
+                font-size: 16px;
+                font-weight: bold;
+                color: darkgreen;
+            }
+            
+            .input-col {
+                flex-grow: 1;
+            }
+            
+            .ibox {
+                border-radius: 10px;
+                height: 30px;
+                width: 200px;
+                padding: 10px;
+                border: 1px solid #ccc;
+                box-sizing: border-box;
+            }
+            
+            h2 {
+                color: darkgreen;
+                text-align: center;
+                margin-bottom: 30px;
+            }
+            
+            .submit-btn {
+                padding: 8px 20px;
+                margin-top: 20px;
+                background-color: darkorange;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-weight: bold;
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .submit-btn:hover {
+                background-color: #e67e00;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="d1">
+            <ul type="none" id="nav">
+                <li style="color:green; font-family:'Times New Roman', Times, serif; padding-right:340px;font-size:30px;">FarmIntel</li>
+                <li style="color:violet; padding-right:40px">Home</li>
+                <li style="color:violet;padding-right:40px">Labs</li>
+                <li style="color:green;padding-right:40px">Analyze</li>
+                <li style="color:violet;padding-right:40px">Expert</li>
+                <li><div style="height:25px; width:50px;color:white; background-color:green; padding:5px;margin-left:370px;">Profile</div></li>
+            </ul>
+        </div>
+        <div id="d2">
+            <div id="inpdet">
+                <h2 style="color:black">Enter Data</h2>
+                <form>
+                    <div class="form-row">
+                        <div class="label-col">Enter Location:</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex: Katpadi">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="label-col">Land (in acres):</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex: 4">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="label-col">pH:</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex:7.6">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="label-col">Nitrogen (N):</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex: 76">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="label-col">Potassium (K):</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex: 79">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="label-col">Phosphorus (P):</div>
+                        <div class="input-col">
+                            <input type="text" class="ibox" placeholder="Ex: 55">
+                        </div>
+                    </div>
+                    
+                    <input type="submit" value="Suggest Crops" class="submit-btn">
+                </form>
+            </div>
+        </div>
+        <div id="d3">
+            <ul type="none" id="fot">
+                <li style="padding-right: 200px; padding-left:200px"><b><span style="color: black;">Contact us:</span></b><span style="color:green">farmintel@gmail.com</span></li>
+                <li><b><span style="color: black;">Phone Number:</span></b><span style="color:green">+91 000 000 0000</span></li>
+            </ul>
+        </div>
+    </body>
+</html>

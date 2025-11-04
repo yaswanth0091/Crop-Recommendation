@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Budget Estimation</title>
+        <style>
+            body, html {
+                margin: -10px;
+                padding: 0;
+                height: 100%;
+                font-family: Arial, sans-serif;
+            }
+            #nav {
+                display: flex;
+                padding-top: 20px;
+            }
+            
+            #d1 {
+                background-color: darkorange;
+                height: 70px;
+                width: 100%;
+            }
+            
+            #budgetbody {
+                background-image: url("budgetimg.jpg");
+                min-height: calc(100vh - 120px);
+                padding: 40px 0;
+                box-sizing: border-box;
+                display: flex;
+                justify-content: center;
+            }
+            
+            .budget-container {
+                background-color: white;
+                width: 600px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                padding: 30px;
+            }
+            
+            .budget-header {
+                color: #2E8B57;
+                font-size: 24px;
+                font-weight: bold;
+                margin-bottom: 30px;
+                text-align: center;
+            }
+            
+            .budget-row {
+                display: flex;
+                justify-content: space-between;
+                padding: 12px 0;
+                border-bottom: 1px solid #eee;
+            }
+            
+            .budget-label {
+                color: #555;
+                font-weight: bold;
+                width: 50%;
+            }
+            
+            .budget-value {
+                color: #333;
+                width: 50%;
+                text-align: right;
+            }
+            
+            .total-row {
+                font-weight: bold;
+                background-color: #f9f9f9;
+                border-radius: 5px;
+                padding: 15px;
+                margin-top: 10px;
+            }
+            
+            .profit-row {
+                font-weight: bold;
+                color: #2E8B57;
+                font-size: 18px;
+                margin-top: 20px;
+            }
+            
+            #d3 {
+                height: 50px;
+                width: 100%;
+                background-color: darkorange;
+            }
+            
+            #fot {
+                display: flex;
+                padding: 20px;
+                justify-content: center;
+                margin-top: -10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="d1">
+            <ul type="none" id="nav">
+                <li style="color:green; font-family:'Times New Roman', Times, serif; padding-right:340px;font-size:30px;">FarmIntel</li>
+                <li style="color:violet; padding-right:40px">Home</li>
+                <li style="color:violet;padding-right:40px">Labs</li>
+                <li style="color:green;padding-right:40px">Analyze</li>
+                <li style="color:violet;padding-right:40px">Expert</li>
+                <li><div style="height:25px; width:50px;color:white; background-color:green; padding:5px;margin-left:370px;">Profile</div></li>
+            </ul>
+        </div>
+        <div id="budgetbody">
+            <div class="budget-container">
+                <div class="budget-header">Budget Estimation - Crop 1</div>
+                
+                <div class="budget-row">
+                    <div class="budget-label">Crop:</div>
+                    <div class="budget-value">Crop A</div>
+                </div>
+                
+                <div class="budget-row">
+                    <div class="budget-label">Cultivation Cost:</div>
+                    <div class="budget-value" id="cultcost">88,000</div>
+                </div>
+                
+                <div class="budget-row">
+                    <div class="budget-label">Fertilizer Cost:</div>
+                    <div class="budget-value" id="fetcost">2,500</div>
+                </div>
+                
+                <div class="budget-row">
+                    <div class="budget-label">Other Costs:</div>
+                    <div class="budget-value" id="othcost">24,500</div>
+                </div>
+                
+                <div class="budget-row total-row">
+                    <div class="budget-label">Total Costs:</div>
+                    <div class="budget-value" id="totcost">115,000</div>
+                </div>
+                
+                <div class="budget-row">
+                    <div class="budget-label">Estimated Revenue:</div>
+                    <div class="budget-value" id="estrev">123,500</div>
+                </div>
+                
+                <div class="budget-row profit-row">
+                    <div class="budget-label">Estimated Profit:</div>
+                    <div class="budget-value" id="profit">8,500</div>
+                </div>
+            </div>
+        </div>
+        <div id="d3">
+            <ul type="none" id="fot">
+                <li style="padding-right: 200px; padding-left:200px"><b><span style="color: black;">Contact us:</span></b><span style="color:green">farmintel@gmail.com</span></li>
+                <li><b><span style="color: black;">Phone Number:</span></b><span style="color:green">+91 000 000 0000</span></li>
+            </ul>
+        </div>
+    </body>
+</html>
